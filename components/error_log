@@ -1,0 +1,35 @@
+[29-Oct-2025 12:16:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:16:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:23:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:26:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:26:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:26:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:38
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 38
+[29-Oct-2025 12:36:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'INSERT INTO' in /home/iwalczdb/public_html/components/add_to_cart.php:72
+Stack trace:
+#0 /home/iwalczdb/public_html/components/add_to_cart.php(72): mysqli->prepare()
+#1 {main}
+  thrown in /home/iwalczdb/public_html/components/add_to_cart.php on line 72

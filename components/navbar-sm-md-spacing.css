@@ -1,0 +1,7 @@
+/* Equal vertical padding for navbar on sm and md screens */
+@media (max-width: 991.98px) {
+  .navbar.custom-navbar-spacing {
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+  }
+}
