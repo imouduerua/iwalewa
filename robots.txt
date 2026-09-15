@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login-user/
+Disallow: /components/footer.php/
+Disallow: /artworks?page=13
+Allow: /
+
+Sitemap: https://iwalewagallery.com/sitemap.xml

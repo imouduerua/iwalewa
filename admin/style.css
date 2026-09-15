@@ -1,0 +1,50 @@
+/* Make offcanvas full-height on all screens */
+.offcanvas.offcanvas-start {
+  width: 280px !important; /* Fixed width */
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Darken collapsed items */
+.bg-dark-darken {
+  background-color: #151a30;
+}
+
+/* Smooth chevron rotation */
+[data-bs-toggle="collapse"] .fa-chevron-down {
+  transition: transform 0.2s ease;
+}
+
+[data-bs-toggle="collapse"][aria-expanded="true"] .fa-chevron-down {
+  transform: rotate(180deg);
+}
+
+/* Active link styling */
+.nav-link.active {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-left: 3px solid #6366f1 !important;
+}
+
+/* Table hover effect */
+.table-hover tbody tr:hover {
+  background-color: rgba(99, 102, 241, 0.05);
+}
+
+/* Modal animation */
+.modal.fade .modal-dialog {
+  transform: translateY(-50px);
+  transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+  transform: none;
+}
+
+/* Card hover lift effect */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}

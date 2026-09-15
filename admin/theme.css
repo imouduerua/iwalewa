@@ -1,0 +1,563 @@
+/* Light and Dark Theme System */
+
+:root {
+  /* Light Theme Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --bg-page: #f5f5f5;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --text-tertiary: #adb5bd;
+  --border-color: #dee2e6;
+  --card-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  --input-bg: #ffffff;
+  --input-border: #dee2e6;
+  --input-text: #212529;
+  --navbar-bg: #ffffff;
+  --navbar-text: #212529;
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #212529;
+  --sidebar-hover: #f8f9fa;
+  --button-bg-primary: #0d6efd;
+  --button-text-primary: #ffffff;
+  --accent-color: #0d6efd;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #0dcaf0;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #000000;
+  --bg-tertiary: #1a1a1a;
+  --bg-page: #000000;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --text-tertiary: #c0c0c0;
+  --border-color: #2a2a2a;
+  --card-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.5);
+  --input-bg: #0a0a0a;
+  --input-border: #2a2a2a;
+  --input-text: #ffffff;
+  --navbar-bg: #000000;
+  --navbar-text: #ffffff;
+  --sidebar-bg: #000000;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #1a1a1a;
+  --button-bg-primary: #0d6efd;
+  --button-text-primary: #ffffff;
+  --accent-color: #0d6efd;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #0dcaf0;
+}
+
+/* Apply theme to body and main elements */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html {
+  background-color: var(--bg-page);
+}
+
+main {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.container-fluid {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.row {
+  background-color: var(--bg-page);
+}
+
+/* Card styling - Most Important */
+.card {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+  box-shadow: var(--card-shadow);
+}
+
+.card-body {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.card-header {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.card-footer {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Badge styling */
+.badge {
+  color: var(--text-primary);
+}
+
+.badge.bg-opacity-10 {
+  background-color: rgba(13, 110, 253, 0.15) !important;
+}
+
+[data-theme="dark"] .badge.bg-opacity-10 {
+  background-color: rgba(13, 110, 253, 0.25) !important;
+  color: #fff !important;
+}
+
+/* Heading and text styling */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+}
+
+p {
+  color: var(--text-primary) !important;
+}
+
+span {
+  color: var(--text-primary) !important;
+}
+
+div {
+  color: var(--text-primary) !important;
+}
+
+li {
+  color: var(--text-primary) !important;
+}
+
+/* Link styling */
+a {
+  color: var(--accent-color) !important;
+}
+
+a:hover {
+  color: #0b5ed7 !important;
+}
+
+/* Table styling */
+.table-responsive {
+  background-color: var(--bg-primary) !important;
+}
+
+.table {
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+  background-color: var(--bg-primary) !important;
+  --bs-table-bg: var(--bg-primary) !important;
+  --bs-table-color: var(--text-primary) !important;
+  --bs-table-border-color: var(--border-color) !important;
+  --bs-table-hover-bg: var(--bg-tertiary) !important;
+  --bs-table-hover-color: var(--text-primary) !important;
+}
+
+.table thead th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.table-dark thead th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.table-dark {
+  color: var(--text-primary) !important;
+  background-color: var(--bg-primary) !important;
+  --bs-table-bg: var(--bg-primary) !important;
+  --bs-table-color: var(--text-primary) !important;
+}
+
+.table tbody {
+  background-color: var(--bg-primary) !important;
+}
+
+.table tbody tr {
+  border-color: var(--border-color) !important;
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.table tbody tr:hover {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+.table td, .table th {
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+  background-color: inherit;
+}
+
+/* Input styling */
+.form-control,
+.form-select,
+textarea {
+  background-color: var(--input-bg) !important;
+  color: var(--input-text) !important;
+  border-color: var(--input-border) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--input-bg) !important;
+  color: var(--input-text) !important;
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-control::placeholder {
+  color: var(--text-tertiary);
+}
+
+.form-label {
+  color: var(--text-primary) !important;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  color: var(--navbar-text) !important;
+  border-color: var(--border-color) !important;
+}
+
+.navbar.bg-primary {
+  background-color: var(--navbar-bg) !important;
+}
+
+.navbar-dark {
+  background-color: var(--navbar-bg) !important;
+}
+
+.navbar-brand {
+  color: var(--navbar-text) !important;
+}
+
+.navbar-brand:hover {
+  color: var(--navbar-text) !important;
+}
+
+.navbar-light .navbar-text,
+.navbar-text {
+  color: var(--navbar-text) !important;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+  color: var(--navbar-text) !important;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: var(--navbar-text) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.navbar-light .navbar-brand {
+  color: var(--navbar-text) !important;
+}
+
+/* Sidebar styling */
+.sidebar,
+.offcanvas {
+  background-color: var(--sidebar-bg) !important;
+  color: var(--sidebar-text) !important;
+  border-color: var(--border-color) !important;
+}
+
+.sidebar a,
+.nav-link {
+  color: var(--sidebar-text) !important;
+}
+
+.sidebar a:hover,
+.nav-link:hover {
+  background-color: var(--sidebar-hover) !important;
+  color: var(--accent-color) !important;
+}
+
+.nav-link.active {
+  background-color: var(--accent-color) !important;
+  color: var(--button-text-primary) !important;
+}
+
+/* Alert styling */
+.alert {
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+  background-color: var(--bg-primary) !important;
+}
+
+.alert-success {
+  background-color: rgba(25, 135, 84, 0.2) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--success-color) !important;
+}
+
+.alert-danger {
+  background-color: rgba(220, 53, 69, 0.2) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--danger-color) !important;
+}
+
+.alert-warning {
+  background-color: rgba(255, 193, 7, 0.2) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--warning-color) !important;
+}
+
+.alert-info {
+  background-color: rgba(13, 202, 240, 0.2) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--info-color) !important;
+}
+
+/* Border styling */
+.border {
+  border-color: var(--border-color) !important;
+}
+
+.border-bottom {
+  border-bottom-color: var(--border-color) !important;
+}
+
+.border-top {
+  border-top-color: var(--border-color) !important;
+}
+
+.border-start {
+  border-start-color: var(--border-color) !important;
+}
+
+.border-end {
+  border-end-color: var(--border-color) !important;
+}
+
+/* Text colors */
+.text-muted {
+  color: var(--text-secondary) !important;
+}
+
+.text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+.text-success {
+  color: var(--success-color) !important;
+}
+
+.text-danger {
+  color: var(--danger-color) !important;
+}
+
+.text-warning {
+  color: var(--warning-color) !important;
+}
+
+.text-info {
+  color: var(--info-color) !important;
+}
+
+/* Buttons */
+.btn-outline-primary {
+  color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--button-text-primary) !important;
+}
+
+.btn-outline-secondary {
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.btn-link {
+  color: var(--accent-color) !important;
+}
+
+.btn-link:hover {
+  color: #0b5ed7 !important;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  background-color: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dropdown-item {
+  color: var(--text-primary) !important;
+  background-color: var(--bg-primary) !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--accent-color) !important;
+}
+
+.dropdown-divider {
+  border-color: var(--border-color) !important;
+}
+
+.dropdown-header {
+  color: var(--text-primary) !important;
+  background-color: var(--bg-primary) !important;
+}
+
+/* Modal styling */
+.modal-content {
+  background-color: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.modal-header {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.modal-footer {
+  background-color: var(--bg-secondary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.modal-title {
+  color: var(--text-primary) !important;
+}
+
+.btn-close {
+  filter: brightness(0.8) invert(1);
+}
+
+[data-theme="light"] .btn-close {
+  filter: none;
+}
+
+/* Code styling */
+code,
+pre {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* Additional utility classes */
+.theme-bg-primary {
+  background-color: var(--bg-primary) !important;
+}
+
+.theme-bg-secondary {
+  background-color: var(--bg-secondary) !important;
+}
+
+.theme-text-primary {
+  color: var(--text-primary) !important;
+}
+
+.theme-text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+/* Canvas styling for charts */
+canvas {
+  filter: none;
+}
+
+[data-theme="dark"] canvas {
+  filter: invert(0.95) hue-rotate(180deg);
+}
+
+/* Offcanvas styling */
+.offcanvas-header {
+  background-color: var(--sidebar-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+.offcanvas-title {
+  color: var(--sidebar-text) !important;
+}
+
+/* Additional element styling */
+.shadow-sm {
+  box-shadow: var(--card-shadow) !important;
+}
+/* List group styling */
+.list-group {
+  border-color: var(--border-color) !important;
+}
+
+.list-group-item {
+  background-color: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.list-group-item:hover {
+  background-color: var(--bg-secondary) !important;
+}
+
+[data-theme="dark"] .list-group-item {
+  background-color: #0a0a0a !important;
+  border-color: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .list-group-item:hover {
+  background-color: #1a1a1a !important;
+}

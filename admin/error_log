@@ -1,0 +1,31 @@
+[04-Sep-2025 14:48:21 UTC] PHP Warning:  Undefined variable $connect in /home/iwalczdb/public_html/admin/artistsa.php on line 8
+[04-Sep-2025 14:48:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function real_escape_string() on null in /home/iwalczdb/public_html/admin/artistsa.php:8
+Stack trace:
+#0 [internal function]: {closure}()
+#1 /home/iwalczdb/public_html/admin/artistsa.php(8): array_map()
+#2 {main}
+  thrown in /home/iwalczdb/public_html/admin/artistsa.php on line 8
+[04-Sep-2025 14:49:40 UTC] PHP Warning:  Undefined variable $connect in /home/iwalczdb/public_html/admin/artistsa.php on line 8
+[04-Sep-2025 14:49:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function real_escape_string() on null in /home/iwalczdb/public_html/admin/artistsa.php:8
+Stack trace:
+#0 [internal function]: {closure}()
+#1 /home/iwalczdb/public_html/admin/artistsa.php(8): array_map()
+#2 {main}
+  thrown in /home/iwalczdb/public_html/admin/artistsa.php on line 8
+[17-Sep-2025 09:25:29 UTC] PHP Warning:  include(./livechat/admin_livechat.php): Failed to open stream: No such file or directory in /home/iwalczdb/public_html/admin/dashboarda.php on line 261
+[17-Sep-2025 09:25:29 UTC] PHP Warning:  include(): Failed opening './livechat/admin_livechat.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/iwalczdb/public_html/admin/dashboarda.php on line 261
+[18-Sep-2025 15:00:34 UTC] PHP Warning:  Undefined variable $cloudinary in /home/iwalczdb/public_html/admin/create_products.php on line 17
+[18-Sep-2025 15:00:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function uploadApi() on null in /home/iwalczdb/public_html/admin/create_products.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/iwalczdb/public_html/admin/create_products.php on line 17
+[01-Dec-2025 09:15:36 UTC] PHP Warning:  Undefined array key "start_date" in /home/iwalczdb/public_html/admin/events.php on line 40
+[01-Dec-2025 09:15:36 UTC] PHP Warning:  Undefined array key "end_date" in /home/iwalczdb/public_html/admin/events.php on line 41
+[01-Dec-2025 09:15:48 UTC] PHP Warning:  Undefined array key "start_date" in /home/iwalczdb/public_html/admin/events.php on line 40
+[01-Dec-2025 09:15:48 UTC] PHP Warning:  Undefined array key "end_date" in /home/iwalczdb/public_html/admin/events.php on line 41
+[01-Dec-2025 09:16:03 UTC] PHP Warning:  Undefined array key "start_date" in /home/iwalczdb/public_html/admin/events.php on line 40
+[01-Dec-2025 09:16:03 UTC] PHP Warning:  Undefined array key "end_date" in /home/iwalczdb/public_html/admin/events.php on line 41
+[01-Dec-2025 09:40:27 UTC] PHP Warning:  Undefined array key "start_date" in /home/iwalczdb/public_html/admin/events.php on line 40
+[01-Dec-2025 09:40:27 UTC] PHP Warning:  Undefined array key "end_date" in /home/iwalczdb/public_html/admin/events.php on line 41
+[01-Dec-2025 09:40:55 UTC] PHP Warning:  Undefined array key "start_date" in /home/iwalczdb/public_html/admin/events.php on line 40
+[01-Dec-2025 09:40:55 UTC] PHP Warning:  Undefined array key "end_date" in /home/iwalczdb/public_html/admin/events.php on line 41

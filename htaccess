@@ -1,0 +1,23 @@
+# RewriteEngine On
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^([^\.]+)$ $1.php [NC,L]
+    
+    # Fix encoded apostrophes in URLs
+    RewriteCond %{REQUEST_URI} ^(.+)&#039;(.+)$ [NC]
+    RewriteRule ^ %1'%2 [L,R=301,NE]
+    
+    # Fix other encoded special characters
+    RewriteCond %{REQUEST_URI} ^(.+)%20(.+)$ [NC]
+    RewriteRule ^ %1\ %2 [L,R=301,NE]
+    
+    # Serve actual files
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^uploads/(.*)$ /iwalewa/uploads/$1 [L]
+</IfModule>

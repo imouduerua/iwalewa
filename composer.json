@@ -1,0 +1,8 @@
+{
+    "require": {
+        "google/apiclient": "^2.18",
+        "phpmailer/phpmailer": "^6.10",
+        "stripe/stripe-php": "^17.3",
+        "cloudinary/cloudinary_php": "^3.1"
+    }
+}
